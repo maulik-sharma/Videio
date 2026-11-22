@@ -10,6 +10,13 @@ cache layer and a CI/CD pipeline that ships it to a VPS.
 
 ---
 
+## Team Members
+
+1. Maulik Sharma
+2. Anmol Sahu
+3. Gaurav Jangid
+4. Suryaansh Sharma
+
 ## Current build status
 
 - **Phase 0:** Skeleton, Docker images, edge routing and CI/CD.
